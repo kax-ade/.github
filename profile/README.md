@@ -4,9 +4,8 @@
 
 ## Repositories
 
-- **[kax-ade/kax](https://github.com/kax-ade/kax)** — Core monorepo: Rust engine & CLI (`kax` / `kaxd`), Go relay/API/registry services, native desktop & web clients, shared protocol, and docs.
+- **[kax-ade/kax](https://github.com/kax-ade/kax)** — Core monorepo: Rust engine & CLI (`kax` / `kaxd`), Go relay/API/registry services, native desktop & web clients, shared protocol, releases/installers, and docs.
 - **[kax-ade/kax-plugins](https://github.com/kax-ade/kax-plugins)** — Official Kax plugins (bundled as the `plugins/` submodule in `kax`).
-- **[kax-ade/kax-releases](https://github.com/kax-ade/kax-releases)** — Release automation, signed desktop installers, and auto-update feeds.
 - **[kax-ade/kax-site](https://github.com/kax-ade/kax-site)** — Download portal and documentation site.
 - **[kax-ade/homebrew-tap](https://github.com/kax-ade/homebrew-tap)** — Official Homebrew tap for Kax CLI and desktop installers.
 
